@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hey folks, I'm RubyLane73898
 
-<!--
-**RubyLane73898/RubyLane73898** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer who enjoys guitar
 
-Here are some ideas to get you started:
+> Greetings! I'm a frontend engineer. Writes TypeScript. Never far from chess. Russian & Serbian speaker. 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** Go, Java, Rust & Linux, PHP, C, TypeScript & Node.js
+
+### Beyond code
+
+- Enjoys language learning and game dev
+- A firm believer in good documentation
+
+### What I'm up to
+
+- 📚 Learning C++ and Rust
+- 🔨 Building a Rust rewrite of something
+- 📍 Around Antwerp
+
+### About me
+
+- 🎯 Interested in open source and clean code
+- 🔭 Currently building a browser extension
+
+_Always happy to talk shop._
